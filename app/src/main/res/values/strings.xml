@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Family Tree</string>
+
+    <!-- Navigation -->
+    <string name="nav_home">Home</string>
+    <string name="nav_tree">Tree</string>
+    <string name="nav_photos">Photos</string>
+    <string name="nav_search">Search</string>
+    <string name="nav_more">More</string>
+
+    <!-- Home Screen -->
+    <string name="home_welcome">Welcome to Your Family Tree</string>
+    <string name="home_total_people">Total People</string>
+    <string name="home_total_photos">Photos</string>
+    <string name="home_total_generations">Generations</string>
+    <string name="home_recent_activity">Recent Activity</string>
+    <string name="home_quick_actions">Quick Actions</string>
+    <string name="home_today_in_history">Today in Family History</string>
+
+    <!-- Actions -->
+    <string name="action_add_person">Add Person</string>
+    <string name="action_upload_photo">Upload Photo</string>
+    <string name="action_search">Search</string>
+    <string name="action_import">Import</string>
+    <string name="action_export">Export</string>
+    <string name="action_edit">Edit</string>
+    <string name="action_delete">Delete</string>
+    <string name="action_save">Save</string>
+    <string name="action_cancel">Cancel</string>
+    <string name="action_share">Share</string>
+
+    <!-- Person Details -->
+    <string name="person_birth">Born</string>
+    <string name="person_death">Died</string>
+    <string name="person_married">Married</string>
+    <string name="person_parents">Parents</string>
+    <string name="person_siblings">Siblings</string>
+    <string name="person_spouses">Spouses</string>
+    <string name="person_children">Children</string>
+    <string name="person_life_events">Life Events</string>
+    <string name="person_biography">Biography</string>
+    <string name="person_photos">Photos</string>
+    <string name="person_documents">Documents</string>
+
+    <!-- Tree View -->
+    <string name="tree_layout_ancestor">Ancestor</string>
+    <string name="tree_layout_descendant">Descendant</string>
+    <string name="tree_layout_fan">Fan Chart</string>
+    <string name="tree_layout_hourglass">Hourglass</string>
+    <string name="tree_focus_on">Focus on this person</string>
+
+    <!-- Search -->
+    <string name="search_hint">Search family members</string>
+    <string name="search_no_results">No results found</string>
+    <string name="search_filters">Filters</string>
+
+    <!-- Import/Export -->
+    <string name="import_gedcom">Import GEDCOM</string>
+    <string name="export_gedcom">Export GEDCOM</string>
+    <string name="export_pdf">Export as PDF</string>
+    <string name="import_success">Import successful</string>
+    <string name="import_error">Import failed</string>
+
+    <!-- Errors -->
+    <string name="error_generic">Something went wrong</string>
+    <string name="error_no_data">No data available</string>
+    <string name="error_permission_denied">Permission denied</string>
+</resources>
